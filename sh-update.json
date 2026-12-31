@@ -1,9 +1,1 @@
-{
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1uDqTa70NgfUT9aH2x1ptH7qYPj-9tpli&export=download&confirm=t",
-  "notes": "إصلاح أولويات التشخيص الثماني: حماية التوقيع وPIN والنسخ الاحتياطية وNuvio، عزل البروفايلات، المشغّل والترجمة العربية، عزل Stremio، كاش البانر وأفضل 10، شاهد الآن والبحث، الأداء، وforce_update",
-  "sha256": "9ede61f72ea49bbe766bf8a0a5839fcf7aaa4eee78a2c28958c66797d3b97e49",
-  "sizeBytes": 65940535,
-  "versionCode": 278,
-  "versionName": "2.6.21",
-  "force_update": false
-}
+{"apkUrl": "https://drive.usercontent.google.com/download?id=1uDqTa70NgfUT9aH2x1ptH7qYPj-9tpli&export=download&confirm=t", "notes": "إصلاحات تشخيص 278: عزل كتالوج Stremio وNuvio عند تبديل البروفايل، استيراد إضافات النسخة الاحتياطية، رابط قناة طازج، بحث وبانر مفضلة، EPG وكاش ذري، تبويبات سبعة بعد حذف الجديد والإشعارات داخل الإعدادات، تحكم البانر دون نزول الشاشة", "sha256": "7946281e1d5cee55f57b6d97dabe555ca2169dc44ece1c12f39c963efca93f12", "sizeBytes": 65924151, "versionCode": 279, "versionName": "2.6.21", "force_update": false}
