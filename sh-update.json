@@ -1,1 +1,9 @@
-{"apkUrl": "https://drive.usercontent.google.com/download?id=1uDqTa70NgfUT9aH2x1ptH7qYPj-9tpli&export=download&confirm=t", "notes": "بانرات السنة الحالية، أفضل 10 أفلام ثابت أسفل بانر الرئيسية بأرقام خلف ملصقات أكبر، وإصلاح السواد خلف معلومات البانر في جميع الأقسام", "sha256": "1c579f1d5df176c16db0a3b0bbaf0fb64b8703731d969005347aced747246192", "sizeBytes": 45214152, "versionCode": 270, "versionName": "2.6.14"}
+{
+  "versionName": "2.6.17",
+  "versionCode": 274,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1uDqTa70NgfUT9aH2x1ptH7qYPj-9tpli&export=download&confirm=t",
+  "sizeBytes": 65883191,
+  "sha256": "06976d9608c82f748ed3dc028cb642fc674938a3096d6b381e15d708b34a41ce",
+  "force_update": false,
+  "notes": "تحديث واحد: Material 3 زجاجي داكن وBento وخط Cairo، شريط علوي جديد، حذف الشريط الجانبي وطبقة الخلفية الضخمة، شريط فئات الأفلام والمسلسلات والقنوات، أزرار البانر ظاهرة، أفضل 10 والبانر من المصادر الخارجية، تحسين تقطيع البث المباشر وسرعة التطبيق والريموت."
+}
