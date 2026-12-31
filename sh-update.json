@@ -1,9 +1,9 @@
 {
-  "versionName": "2.6.20",
-  "versionCode": 277,
   "apkUrl": "https://drive.usercontent.google.com/download?id=1uDqTa70NgfUT9aH2x1ptH7qYPj-9tpli&export=download&confirm=t",
-  "sizeBytes": 65907767,
-  "sha256": "d228154efe6a2ba83f2589b06c9013102abe4c7afdb9db23491b899a5dd77a2e",
-  "force_update": false,
-  "notes": "إصلاح أولويات التشخيص الست: بيانات البروفايلات وعزل الإضافات، وصول القنوات وجديد والإشعارات وتبديل البروفايل، البانر الخارجي ومطابقة شاهد الآن مع IPTV، الأداء بعيدا عن الخيط الرئيسي، الترجمة العربية والرابط الطازج، وتوحيد النسخ."
+  "notes": "إصلاح أولويات التشخيص الثماني: حماية التوقيع وPIN والنسخ الاحتياطية وNuvio، عزل البروفايلات، المشغّل والترجمة العربية، عزل Stremio، كاش البانر وأفضل 10، شاهد الآن والبحث، الأداء، وforce_update",
+  "sha256": "9ede61f72ea49bbe766bf8a0a5839fcf7aaa4eee78a2c28958c66797d3b97e49",
+  "sizeBytes": 65940535,
+  "versionCode": 278,
+  "versionName": "2.6.21",
+  "force_update": false
 }
